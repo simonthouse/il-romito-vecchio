@@ -1,13 +1,18 @@
 # Il Romito Vecchio
 
-> Azienda agricola familiare di Lorenzo ed Elisa sulle Colline Lucchesi, in Toscana. Produce castagne, farina di castagne bio e olio dei propri olivi. Consegne principalmente a Lucca, Pisa e Pistoia, da concordare direttamente.
+> Azienda agricola familiare di Lorenzo ed Elisa sulle Colline Lucchesi, in Toscana. Produce castagne, farina di castagne e olio dei propri olivi. Consegne principalmente a Lucca, Pisa e Pistoia, da concordare direttamente.
 
 ## Informazioni essenziali
 
 - Nome: Il Romito Vecchio.
 - Referenti: Lorenzo ed Elisa.
-- Zona dell’azienda: Colline Lucchesi, Toscana, Italia. Non è pubblicato un indirizzo preciso.
-- Prodotti: castagne, farina di castagne bio e olio dei propri olivi.
+- Zona dell’azienda: Colline Lucchesi, Toscana, Italia.
+- Indirizzo: Via della Croce di Brancoli, 1737, 55100 Lucca LU, Italia.
+- Orari: tutti i giorni dalle 09:00 alle 18:00, ora locale italiana.
+- Lingue del sito: italiano, inglese, francese e spagnolo.
+- Lingue delle risposte ai clienti: principalmente italiano e inglese. La traduzione del sito non garantisce assistenza in francese o spagnolo.
+- Email: ilromitovecchio@gmail.com.
+- Prodotti: castagne, farina di castagne e olio dei propri olivi.
 - Metodo descritto dall’azienda: tradizionale al naturale.
 - Consegne: principalmente a Lucca, Pisa e Pistoia. Copertura, modalità, tempi ed eventuali costi vanno verificati direttamente con l’azienda.
 - Disponibilità, formati e prezzi: su richiesta, in base alla stagione e alle scorte.
@@ -15,20 +20,29 @@
 - Il sito è una vetrina: non permette acquisti o pagamenti online.
 - Le immagini dei prodotti e dei paesaggi sono illustrazioni evocative, non fotografie dell’azienda.
 
+## Versioni linguistiche
+
+- [Italiano](https://simonthouse.github.io/il-romito-vecchio/): versione principale.
+- [English](https://simonthouse.github.io/il-romito-vecchio/en/): English version.
+- [Français](https://simonthouse.github.io/il-romito-vecchio/fr/): version française.
+- [Español](https://simonthouse.github.io/il-romito-vecchio/es/): versión española.
+
 ## Sezioni del sito
 
-- [Lorenzo ed Elisa e l’azienda](index.html#radici): presentazione dell’azienda agricola familiare.
-- [Castagne](index.html#castagne): castagne dei castagni dell’azienda.
-- [Farina di castagne bio](index.html#farina-di-castagne): farina per castagnaccio, necci e altre ricette.
-- [Olio toscano](index.html#olio-toscano): olio degli olivi dell’azienda; non è specificata una classificazione merceologica.
-- [Domande frequenti](index.html#domande-frequenti): prodotti, contatti e consegne.
-- [Contatti](index.html#contatti): telefono e WhatsApp di Lorenzo ed Elisa.
+- [Lorenzo ed Elisa e l’azienda](https://simonthouse.github.io/il-romito-vecchio/#radici): presentazione dell’azienda agricola familiare.
+- [Castagne](https://simonthouse.github.io/il-romito-vecchio/#castagne): castagne dei castagni dell’azienda.
+- [Farina di castagne](https://simonthouse.github.io/il-romito-vecchio/#farina-di-castagne): farina per castagnaccio, necci e altre ricette.
+- [Olio toscano](https://simonthouse.github.io/il-romito-vecchio/#olio-toscano): olio degli olivi dell’azienda; non è specificata una classificazione merceologica.
+- [Domande frequenti](https://simonthouse.github.io/il-romito-vecchio/#domande-frequenti): prodotti, contatti e consegne.
+- [Contatti](https://simonthouse.github.io/il-romito-vecchio/#contatti): indirizzo, orari, telefono, email e WhatsApp Business di Lorenzo ed Elisa.
 
 ## Canali ufficiali
 
 - [WhatsApp](https://wa.me/393793184362): richieste sui prodotti e sulle consegne.
+- [Catalogo prodotti WhatsApp Business](https://wa.me/c/393793184362): consultazione dei prodotti; verificare disponibilità e prezzi direttamente con l’azienda.
+- [Email](mailto:ilromitovecchio@gmail.com): richieste all’azienda.
 - [Instagram](https://www.instagram.com/ilromitovecchio/): profilo dell’azienda.
 
 ## Limiti delle informazioni disponibili
 
-Non sono pubblicati prezzi, orari di apertura, indirizzo preciso, spedizioni nazionali, recensioni, codici di certificazione o tempi di consegna garantiti. Per ulteriori informazioni contattare direttamente l’azienda. Il contenuto della pagina HTML rimane la fonte principale; questo file è una sintesi facoltativa.
+Nel sito non sono pubblicati prezzi, spedizioni nazionali, recensioni, codici di certificazione o tempi di consegna garantiti. Per ulteriori informazioni contattare direttamente l’azienda. Il contenuto della pagina HTML rimane la fonte principale; questo file è una sintesi facoltativa.

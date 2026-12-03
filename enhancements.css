@@ -54,6 +54,15 @@ h2 {
 .faq-list details[open] summary::after { transform: rotate(45deg); }
 .faq-list p { margin: 0; padding: 0 20px 24px 0; }
 .mobile-contact { display: none; }
+.catalog-cta { margin-top: 28px; text-align: center; }
+.catalog-cta .button { white-space: normal; }
+.contact-details a { overflow-wrap: anywhere; gap: 12px; }
+.contact-details a > span { flex-shrink: 0; }
+.footer-top > p { overflow-wrap: anywhere; }
+.footer-top > p a { text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 650px) {
+  .catalog-cta .button { width: 100%; text-align: left; justify-content: space-between; }
+}
 
 /* Stessa soglia del menu JavaScript: navigazione comoda anche su tablet. */
 @media (max-width: 900px) {

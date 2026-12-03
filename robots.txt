@@ -1,4 +1,6 @@
 # Pubblicare nella radice del dominio. Non sostituisce le direttive noindex delle pagine.
-# Sitemap: aggiungere l'URL assoluto della sitemap dopo aver confermato il dominio.
+# Su GitHub Pages in sottocartella questo file non governa la radice del dominio.
+# Inviare anche la sitemap direttamente a Google Search Console e Bing Webmaster Tools.
 User-agent: *
 Allow: /
+Sitemap: https://simonthouse.github.io/il-romito-vecchio/sitemap.xml

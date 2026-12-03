@@ -1,0 +1,33 @@
+/* Selettore lingua condiviso: link HTML reali, nessun redirect automatico. */
+.language-bar { border-top: 1px solid var(--line); background: var(--cream); }
+.language-inner { min-height: 48px; display: flex; justify-content: flex-end; align-items: center; gap: 18px; }
+.language-inner > span { font-size: 11px; color: var(--muted); }
+.language-links { display: flex; align-items: center; gap: 4px; }
+.language-links a { display: inline-flex; min-width: 44px; min-height: 44px; justify-content: center; align-items: center; font-size: 12px; letter-spacing: 1px; border-radius: 3px; }
+.language-links a:hover { background: var(--paper); }
+.language-links a[aria-current='page'] { background: var(--ink); color: var(--cream); font-weight: 600; }
+html { scroll-padding-top: 170px; }
+.product-card { scroll-margin-top: 0; }
+.header nav { gap: clamp(14px, 2vw, 32px); }
+.header nav a { white-space: normal; }
+:lang(fr) h1, :lang(es) h1 { font-size: clamp(44px, 4.7vw, 68px); }
+:lang(fr) .brand small, :lang(es) .brand small { letter-spacing: 1.2px; }
+@media (max-width: 1100px) and (min-width: 901px) {
+  .header nav { font-size: 12px; gap: 16px; }
+  .nav-contact { gap: 12px; padding: 10px 12px; }
+}
+@media (max-width: 900px) {
+  .language-inner { justify-content: space-between; }
+  .header nav { top: 129px; max-height: calc(100dvh - 129px); gap: 0; }
+  :lang(fr) h1, :lang(es) h1 { font-size: clamp(36px, 5.2vw, 48px); }
+}
+@media (max-width: 650px) {
+  html { scroll-padding-top: 149px; }
+  a, button, summary { scroll-margin-block: 149px; }
+  .language-inner { gap: 12px; }
+  .language-inner > span { font-size: 12px; }
+  :lang(fr) h1, :lang(es) h1 { font-size: clamp(35px, 9.5vw, 55px); letter-spacing: -1px; }
+  :lang(en) .brand small, :lang(fr) .brand small, :lang(es) .brand small { font-size: 7px; letter-spacing: .5px; }
+  .mobile-contact a { overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

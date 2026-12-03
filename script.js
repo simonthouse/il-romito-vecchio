@@ -3,6 +3,14 @@
 // Miglioramento progressivo: testi, FAQ e contatti funzionano anche senza JS.
 document.documentElement.classList.add('js');
 
+const language = document.documentElement.lang.split('-')[0];
+const menuLabels = {
+  it: { open: 'Apri menu', close: 'Chiudi menu' },
+  en: { open: 'Open menu', close: 'Close menu' },
+  fr: { open: 'Ouvrir le menu', close: 'Fermer le menu' },
+  es: { open: 'Abrir menú', close: 'Cerrar menú' }
+}[language] || { open: 'Open menu', close: 'Close menu' };
+
 const toggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigazione');
 const header = document.querySelector('.header');
@@ -12,7 +20,7 @@ const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 if (toggle && navigation) {
   const setMenu = (open) => {
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Chiudi menu' : 'Apri menu');
+    toggle.setAttribute('aria-label', open ? menuLabels.close : menuLabels.open);
     navigation.classList.toggle('is-open', open);
     document.body.classList.toggle('menu-open', open);
   };
