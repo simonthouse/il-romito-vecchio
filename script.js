@@ -14,6 +14,8 @@ const menuLabels = {
 const toggle = document.querySelector('.menu-toggle');
 const navigation = document.querySelector('#navigazione');
 const header = document.querySelector('.header');
+const languageDropdown = document.querySelector('.language-dropdown');
+const languageSummary = languageDropdown?.querySelector('summary');
 const compactLayout = window.matchMedia('(max-width: 900px)');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -23,6 +25,7 @@ if (toggle && navigation) {
     toggle.setAttribute('aria-label', open ? menuLabels.close : menuLabels.open);
     navigation.classList.toggle('is-open', open);
     document.body.classList.toggle('menu-open', open);
+    if (!open && languageDropdown) languageDropdown.open = false;
   };
 
   toggle.addEventListener('click', () => {
@@ -34,6 +37,8 @@ if (toggle && navigation) {
   });
 
   document.addEventListener('keydown', (event) => {
+    // Escape chiude prima il sottomenu lingua, poi il menu principale.
+    if (event.key === 'Escape' && languageDropdown?.open) return;
     if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
       setMenu(false);
       toggle.focus();
@@ -49,6 +54,26 @@ if (toggle && navigation) {
   });
 
   compactLayout.addEventListener('change', () => setMenu(false));
+}
+
+if (languageDropdown) {
+  document.addEventListener('click', (event) => {
+    if (!languageDropdown.contains(event.target)) languageDropdown.open = false;
+  });
+
+  languageDropdown.addEventListener('focusout', (event) => {
+    if (event.relatedTarget && !languageDropdown.contains(event.relatedTarget)) {
+      languageDropdown.open = false;
+    }
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && languageDropdown.open) {
+      event.preventDefault();
+      languageDropdown.open = false;
+      languageSummary?.focus();
+    }
+  });
 }
 
 const year = document.querySelector('#year');
