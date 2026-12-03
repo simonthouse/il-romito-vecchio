@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="640" viewBox="0 0 600 640">
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e1e4d3"/><stop offset="1" stop-color="#f1dfb8"/></linearGradient>
+  <linearGradient id="table" x2="0" y2="1"><stop stop-color="#b59a72"/><stop offset="1" stop-color="#806547"/></linearGradient>
+  <linearGradient id="basket" x2="0" y2="1"><stop stop-color="#c09b63"/><stop offset="1" stop-color="#8d643b"/></linearGradient>
+  <radialGradient id="nut" cx=".3" cy=".25" r=".8"><stop stop-color="#c38a51"/><stop offset=".4" stop-color="#985c36"/><stop offset="1" stop-color="#4c2b21"/></radialGradient>
+  <linearGradient id="glass" x2="1" y2="0"><stop stop-color="#354b2c"/><stop offset=".35" stop-color="#6c7946"/><stop offset="1" stop-color="#253d28"/></linearGradient>
+  <linearGradient id="bag" x2="1" y2=".5"><stop stop-color="#b59d75"/><stop offset=".4" stop-color="#dfceac"/><stop offset="1" stop-color="#ae9770"/></linearGradient>
+  <pattern id="weave" width="28" height="20" patternUnits="userSpaceOnUse"><path d="M0 5h28M0 15h28M7 0v10m14 0v10" fill="none" stroke="#e3bd7e" stroke-width="2" opacity=".55"/></pattern>
+  <g id="olive"><path d="M0 25 3-40M0 0-23-30M2-10 26-40" stroke="#726b4b" stroke-width="5" fill="none"/><ellipse cy="-48" rx="41" ry="29" fill="#7f8e63"/><ellipse cx="-17" cy="-42" rx="26" ry="21" fill="#919e73"/><ellipse cx="19" cy="-57" rx="25" ry="21" fill="#a6ae82"/><path d="m-22-49 14-8m12 18 18-9" stroke="#c0c6a2" stroke-width="2"/></g>
+  <g id="chestnut"><path d="M-23 13c-15-19 6-40 21-55 15 16 35 28 28 46-5 24-37 27-49 9" fill="url(#nut)"/><path d="M-19 20q18 11 38-3" stroke="#d1b07a" stroke-width="7" fill="none"/><path d="M-15-3q-2-12 11-25" stroke="#ddb079" stroke-width="3" stroke-linecap="round" fill="none"/></g>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".65" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".07"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
+</defs>
+<g filter="url(#grain)">
+  <path fill="url(#sky)" d="M0 0h600v640H0z"/>
+  <circle cx="390" cy="125" r="45" fill="#f3e7c7"/>
+  <path d="m-30 263 125-88 83 48 109-104 114 99 70-35 157 93v180H0" fill="#b9bea0"/>
+  <path d="m201 201 86-82 114 99-81-36-26 8-20-26-29 31" fill="#d3d4b8"/>
+  <path d="M-20 312c117-92 227-59 326-48s197-44 320 5v204H0" fill="#9ea77b"/>
+  <path d="M-20 363c148-72 221-43 358-6s208-22 288-48v192H0" fill="#74885a"/>
+  <path d="M21 374q147-49 294 0M-6 398q159-44 310 1M-12 423q173-41 309 0" stroke="#abb084" stroke-width="3" opacity=".45" fill="none"/>
+  <g transform="translate(363 294)"><path d="M-31 0 21-13 68 2v59l-99-9" fill="#d3bc8d"/><path d="m21-13 47 15v59l-47-8" fill="#b5a177"/><path d="m-40 3 60-29L78 0 67 8 20-12-30 12" fill="#995d3d"/><path d="M-16 17h13v17h-13m42-10h13v17H26" fill="#46513a"/><path d="M4 54V35q7-8 14 0v21" fill="#4c5140"/><path d="M84 55c-16-26-8-65 0-88 10 25 19 64 0 88m24 3c-11-21-5-49 1-67 8 21 15 47-1 67" fill="#3d5638"/></g>
+  <use href="#olive" transform="translate(75 333) scale(.8)"/><use href="#olive" transform="translate(167 331) scale(.6)"/><use href="#olive" transform="translate(253 343) scale(.5)"/>
+  <path d="M0 452c111-46 215-36 304-19s224-40 296-50v169H0" fill="#536d46"/>
+  <use href="#olive" transform="translate(516 414) scale(1.35)"/>
+  <path d="M-20 498 600 465v175H0" fill="url(#table)"/>
+  <path d="m0 548 600-29M0 600l600-24M120 491l-12 149m282-163 11 163" stroke="#6e563c" stroke-width="3" opacity=".4"/>
+  <path d="m24 526 62-4m-48 54 88-4m329 40 95-5" stroke="#d1b58a" stroke-width="2" opacity=".45"/>
+  <ellipse cx="297" cy="556" rx="208" ry="21" fill="#483f2b" opacity=".17"/>
+  <g transform="translate(427 383)"><path d="M-15-40h30v47q0 10 18 20 8 6 8 18v112q0 9-10 9h-62q-10 0-10-9V45q0-12 8-18Q-15 17-15 7Z" fill="url(#glass)"/><rect x="-19" y="-61" width="38" height="26" rx="3" fill="#aa8c54"/><path d="M-19-52h38m-38 10h38" stroke="#cfb17a" stroke-width="2"/><path d="M-29 73h58v67h-58z" fill="#ece5cc"/><path d="M-20 85h40m-40 42h40" stroke="#b6ab84"/><text y="111" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#485b34">Olio</text><path d="M-8-26V8q0 18-19 30" stroke="#a4af76" stroke-width="3" opacity=".4" fill="none"/></g>
+  <g transform="translate(313 440)"><path d="M-48-51q-10 42-15 121 60 17 119-1-2-74-17-120" fill="url(#bag)"/><ellipse cx="-4" cy="-52" rx="45" ry="12" fill="#9e8865"/><path d="M-47-52q10-21 29-19 16-14 32-1 17-1 26 20-41 11-87 0" fill="#e9ddbf"/><path d="M-48-45q44 12 88 0" stroke="#8f7955" stroke-width="3" fill="none"/><path d="M-39-11h70v59h-70z" fill="#f1e8d2" transform="rotate(-3)"/><text x="-4" y="12" font-family="Georgia,serif" font-size="13" text-anchor="middle" fill="#4c5939">Farina</text><text x="-4" y="29" font-family="Georgia,serif" font-size="9" text-anchor="middle" fill="#4c5939">di castagne</text></g>
+  <path d="M92 466q9-92 88-91 74 1 85 91" fill="none" stroke="#946e40" stroke-width="13"/>
+  <path d="M92 466q9-92 88-91 74 1 85 91" fill="none" stroke="#d6b17a" stroke-width="5"/>
+  <path d="M77 469q101-28 202 0l-24 75q-75 24-155 0Z" fill="url(#basket)"/>
+  <path d="M77 469q101-28 202 0l-24 75q-75 24-155 0Z" fill="url(#weave)"/>
+  <ellipse cx="178" cy="467" rx="101" ry="23" fill="#654b2f"/>
+  <use href="#chestnut" transform="translate(122 463) rotate(-15) scale(.8)"/><use href="#chestnut" transform="translate(173 449) rotate(12) scale(.95)"/><use href="#chestnut" transform="translate(226 463) rotate(30) scale(.8)"/><use href="#chestnut" transform="translate(177 475) rotate(-14) scale(.72)"/>
+  <path d="M78 469q100 39 201 0" fill="none" stroke="#d5b17b" stroke-width="9"/>
+  <use href="#chestnut" transform="translate(281 555) rotate(20) scale(.72)"/><use href="#chestnut" transform="translate(329 568) rotate(-20) scale(.6)"/>
+  <path d="M374 583q50-40 114-32-37 45-114 32" fill="#75864d"/><path d="m377 581 94-24" stroke="#b5b981" stroke-width="2"/>
+</g>
+</svg>
