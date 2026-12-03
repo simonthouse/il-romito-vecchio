@@ -1,0 +1,4 @@
+# Pubblicare nella radice del dominio. Non sostituisce le direttive noindex delle pagine.
+# Sitemap: aggiungere l'URL assoluto della sitemap dopo aver confermato il dominio.
+User-agent: *
+Allow: /
